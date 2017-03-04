@@ -1,6 +1,7 @@
 
 The following code segment generates the endpoints required for a managed blog with unauthenticated endpoints for CRUD operations.
 
+
 ````javascript
 
 // Require Adipisici
@@ -44,31 +45,30 @@ website.database.initiate_connection().then( function( ) {
 
 // Retrieve all blog posts
 website.server.createEndpoint( 'get', '/blog', function(request ) {
-    return website.database.allDocuments( 'project' );
+    return website.database.allDocuments( 'blog_post' );
 } );
 
 // Retrieve a specific blog post
 website.server.createEndpoint( 'get', '/blog/:blog_url', function(request ) {
-    return website.database.find( 'project', { url : request.params.blog_url } );
+    return website.database.find( 'blog_post', { url : request.params.blog_url } );
 } );
 
 // Upsert blog post
 website.server.createEndpoint( 'put', '/blog/:blog_url', function(request ) {
-    return website.format( 'project', request.body ).then( function( entry ) {
-        website.database.upsert( 'project', { url : request.params.blog_url }, entry );
+    return website.format( 'blog_post', request.body ).then( function( entry ) {
+        website.database.upsert( 'blog_post', { url : request.params.blog_url }, entry );
     } ) ;
 } );
 
 // Edit blog post
 website.server.createEndpoint( 'patch', '/blog/:blog_url', function(request ) {
-    return website.database.update( 'project', { url : request.params.blog_url }, request.body );
+    return website.database.update( 'blog_post', { url : request.params.blog_url }, request.body );
 } );
 
 // Delete blog post
 website.server.createEndpoint( 'delete', '/blog/:blog_url', function(request ) {
-    return website.database.delete( 'project', { url : request.params.blog_url } );
+    return website.database.delete( 'blog_post', { url : request.params.blog_url } );
 } );
 
 
 ````
-
