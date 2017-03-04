@@ -1,5 +1,6 @@
 Todo List:
  * Refactor data forms, update Content validation and consider migrating data models to mongoose ( CMS )
+ * Write automated testing scripts ( testing )
  * Implement Managed endpoints ( security )
  * Update Content validation and consider migrating backend mongoose ( CMS )
  * Integrate Hammer for general Express Security ( security )
