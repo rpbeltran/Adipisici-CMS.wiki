@@ -36,4 +36,4 @@ These tools are in no way required by Adipisici, but may come in handy during de
 
 [MongoChef (or whatever they are calling it now)](https://studio3t.com/download/ ) Useful for manually accessing the database to verify that things are working properly.
 
-[Postman] (https://www.getpostman.com) Extremely useful for testing out endpoints. Just make sure to set your headers right for JSON data.
+[Postman](https://www.getpostman.com) Extremely useful for testing out endpoints. Just make sure to set your headers right for JSON data.
