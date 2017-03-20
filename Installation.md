@@ -13,7 +13,7 @@ MongoDB can be installed from it's download center, or using [homebrew](https://
 Until Adipisici goes live on npm, some dependencies will have to be installed manually. Current dependencies are on the NodeJS Drivers for MongoDB, and ExpressJS:
 
     >> npm install mongodb --save
-    >> npm install express`
+    >> npm install express --save
 
 ## Install Adipisici
 
