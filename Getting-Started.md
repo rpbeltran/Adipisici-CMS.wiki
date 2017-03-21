@@ -169,6 +169,12 @@ The http 'delete' method is the obvious choice here, and database.delete( data_f
 
 ## Run it
 
+First prepare the database by running the command:
+
+    >> mongod --dbpath=./database
+
+Closing this process in terminal ends the database, so prepare to switch to a new tab in Terminal. 
+
 You can now launch your backend server with 
 
     >> node index.js
@@ -182,6 +188,8 @@ You can automate this command with npm by adding the following to you `package.j
 and running
 
     >> npm start
+
+Note: database must still be running
 
 **Testing Endpoints**
 
