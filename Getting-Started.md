@@ -46,7 +46,9 @@ Now we're ready to start coding the backend. Create a new javascript file in you
 First thing we're going to do is import the Adipisici class Using the following code:
 
     // Require Adipisici
-    Adipisici = require( './lib/adipisici' );
+    Adipisici = require( './lib/adipisici/lib/adipisici.js' );
+
+Note that while this line is long and annoying for now, it will be shortened when 1.0 is released on NPM to `require( 'adipisici' )`
 
 Now we will instantiate a new Adipisici object with:
 
