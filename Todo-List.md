@@ -1,16 +1,29 @@
-Todo List:
- * Refactor data forms, update Content validation and consider migrating data models to mongoose ( CMS )
- * Write automated testing scripts ( testing )
- * Implement Managed endpoints ( security )
- * Update Content validation and consider migrating backend mongoose ( CMS )
- * Integrate Hammer for general Express Security ( security )
- * Rate limit authentication ( security )
- * Client-side resource caching for get requests ( optimization, security )
- * Sessions implementation ( security )
- * Implement hooks ( CMS )
- * Integrate Analytics ( CMS )
+### Major Todo List:
+ * Write automated testing scripts ( testing ) ***
+ * Implement Managed endpoints ( security ) ***
+ * Update Content validation ( CMS ) ***
+ * Consider Integrating Hammer for general Express Security ( security ) ***
+ * Rate limit authentication ( security ) ***
+ * Client-side resource caching for get requests ( optimization, security ) ***
+ * Sessions implementation ( security ) ***
+ * Implement hooks ( CMS ) ***
+ * Integrate Analytics ( CMS ) ***
  * Integrated VCS enabled directories ( CMS )
  * Admin control panel ( CMS )
  * Pre-release site versioning ( CMS )
  * Support for collaboration ( admin, security )
  * Support for authenticated sites ( security )
+
+*** Indicates a required item for v1.0 launch
+
+
+### Minor Todo List:
+ * Implement batch write operations in the data layer 
+ * 
+
+
+### Wiki Todo List:
+ * Reflect changes from data layer refactor
+ * Write article on designing data form schemas
+ * Write article on data layer CRUD operations
+ * Write article on testing with Postman and MongoChef
