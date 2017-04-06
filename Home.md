@@ -1,5 +1,8 @@
 This is a wiki for the Adipisici-CMS.
+Wiki pages will be updated as changes occur.
 
-Wiki pages will be updated when changes occur.
+**Wiki Todo:**
+* Adipisici API Documentation 
+* Data Layer API Documentation
+* REST_Server API Documentation
 
-Full documentation coming soon.
