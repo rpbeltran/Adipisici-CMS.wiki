@@ -5,6 +5,7 @@ Getting Started
 1. [Example Usage](https://github.com/rpbeltran/Adipisici-CMS/wiki/Example-Usage)
 2. [Installation](https://github.com/rpbeltran/Adipisici-CMS/wiki/Installation)
 3. [Getting Started](https://github.com/rpbeltran/Adipisici-CMS/wiki/Getting-Started)
+4. [Testing Endpoints with Postman](https://github.com/rpbeltran/Adipisici-CMS/wiki/Testing-Endpoints-with-Postman)
 
 API Docs (Coming Soon)
 
