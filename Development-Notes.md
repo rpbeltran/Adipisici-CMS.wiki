@@ -9,6 +9,8 @@ Just push to Master so long as:
 
 Otherwise, consider creating a new branch, and making a pull request. This allows major changes to be tested before being released, and ensures that there is some kind of documentation about what's going on before wiki updates can be made. After the release of v1.0, all changes should be made in pull requests.
 
+Major features should be reflected in documentation on the wiki. Note that with the custom sidebar, new pages must be manually added.
+
 **Incrementing Version**
 
 Versioning will follow the scheme: MAJOR.MINOR.PATCH
@@ -22,7 +24,7 @@ After V1.0:
 For Breaking changes update version major. For new features update version minor. For bug fixes and minor refactors, update version patch.
 
 
-**Project Coding Styles:**
+**Coding Practices:**
 
 In general:
 * Code should be reasonably clear and concise
