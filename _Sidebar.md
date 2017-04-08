@@ -6,7 +6,7 @@ Getting Started
 2. [Installation](https://github.com/rpbeltran/Adipisici-CMS/wiki/Installation)
 3. [Getting Started](https://github.com/rpbeltran/Adipisici-CMS/wiki/Getting-Started)
 
-API Documentation (Coming Soon)
+API Docs (Coming Soon)
 
 Development
 1. [Development Notes](https://github.com/rpbeltran/Adipisici-CMS/wiki/Development-Notes)
