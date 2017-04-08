@@ -5,12 +5,12 @@ Getting Started
 1. [Example Usage](https://github.com/rpbeltran/Adipisici-CMS/wiki/Example-Usage)
 2. [Installation](https://github.com/rpbeltran/Adipisici-CMS/wiki/Installation)
 3. [Getting Started](https://github.com/rpbeltran/Adipisici-CMS/wiki/Getting-Started)
-4. [Testing Endpoints with Postman](https://github.com/rpbeltran/Adipisici-CMS/wiki/Testing-Endpoints-with-Postman)
+4. [Testing Endpoints with Postman (coming soon)](https://github.com/rpbeltran/Adipisici-CMS/wiki/Testing-Endpoints-with-Postman)
 
-API Docs (Coming Soon)
-1. [Adipisici](https://github.com/rpbeltran/Adipisici-CMS/wiki/Adipisici)
-2. [Data Layer](https://github.com/rpbeltran/Adipisici-CMS/wiki/Data-Layer)
-3. [REST Server](https://github.com/rpbeltran/Adipisici-CMS/wiki/REST-Server)
+API Docs
+1. [Adipisici (Coming Soon)](https://github.com/rpbeltran/Adipisici-CMS/wiki/Adipisici)
+2. [Data Layer (Coming Soon)](https://github.com/rpbeltran/Adipisici-CMS/wiki/Data-Layer)
+3. [REST Server (Coming Soon)](https://github.com/rpbeltran/Adipisici-CMS/wiki/REST-Server)
 
 Development
 1. [Development Notes](https://github.com/rpbeltran/Adipisici-CMS/wiki/Development-Notes)
