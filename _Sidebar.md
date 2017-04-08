@@ -8,6 +8,9 @@ Getting Started
 4. [Testing Endpoints with Postman](https://github.com/rpbeltran/Adipisici-CMS/wiki/Testing-Endpoints-with-Postman)
 
 API Docs (Coming Soon)
+1. [Adipisici](https://github.com/rpbeltran/Adipisici-CMS/wiki/Adipisici)
+2. [Data Layer](https://github.com/rpbeltran/Adipisici-CMS/wiki/Data-Layer)
+3. [REST Server](https://github.com/rpbeltran/Adipisici-CMS/wiki/REST-Server)
 
 Development
 1. [Development Notes](https://github.com/rpbeltran/Adipisici-CMS/wiki/Development-Notes)
