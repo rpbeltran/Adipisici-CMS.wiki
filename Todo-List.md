@@ -7,11 +7,10 @@
  * Client-side resource caching for get requests ( optimization, security ) ***
  * Sessions implementation ( security ) ***
  * Implement hooks ( CMS ) ***
- * Integrate Analytics ( CMS ) ***
- * Integrated VCS enabled directories ( CMS )
+ * Integrate Analytics ( CMS )
+ * Support for collaboration ( security )
  * Admin control panel ( CMS )
  * Pre-release site versioning ( CMS )
- * Support for collaboration ( admin, security )
  * Support for authenticated sites ( security )
 
 *** Indicates a required item for v1.0 launch
