@@ -3,7 +3,8 @@
  * Implement Managed endpoints ( security ) ***
  * Update Content validation ( CMS ) ***
  * Consider Integrating Hammer for general Express Security ( security ) ***
- * Rate limit authentication ( security ) ***
+ * Consider rate limiting authentication ( security ) ***
+ * Implement checks for XSS injections ( security ) ***
  * Client-side resource caching for get requests ( optimization, security ) ***
  * Sessions implementation ( security ) ***
  * Implement hooks ( CMS ) ***
